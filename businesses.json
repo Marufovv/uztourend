@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1778590460437,
+    "name": "cxcvvcxv",
+    "type": "Recreation",
+    "region": "Toshkent shahri",
+    "district": "Yashnobod",
+    "phone": "+998336561252",
+    "description": "fbdfbvc",
+    "status": "approved",
+    "createdAt": "12.05.2026, 17:54:20"
+  },
+  {
+    "id": 1778590490086,
+    "name": "dhjvshgjf",
+    "type": "Hotel",
+    "region": "Toshkent shahri",
+    "district": "Yashnobod",
+    "phone": "5658549611",
+    "description": "dfghjhgfdserty",
+    "status": "approved",
+    "createdAt": "12.05.2026, 17:54:50"
+  },
+  {
+    "id": 1778590506795,
+    "name": "asdfghj",
+    "type": "Restaurant",
+    "region": "Samarqand viloyati",
+    "district": "Nurobod",
+    "phone": "1234567890",
+    "description": "iuytrewq",
+    "status": "approved",
+    "createdAt": "12.05.2026, 17:55:06"
+  },
+  {
+    "id": 1778590527511,
+    "name": "uytrew",
+    "type": "Tour guide",
+    "region": "Toshkent shahri",
+    "district": "Shayxontohur",
+    "phone": "09876543211",
+    "description": "sxdgfb",
+    "status": "approved",
+    "createdAt": "12.05.2026, 17:55:27"
+  }
+]
